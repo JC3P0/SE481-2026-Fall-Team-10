@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Magic 8 Ball</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+    <h1>Magic 8 Ball</h1>
+    <p class="subtitle">Ask a yes-or-no question, then shake the ball.</p>
+
+    <form id="ask-form">
+        <input id="question" type="text" maxlength="200" autocomplete="off"
+               placeholder="Will our Jenkins build pass?" required>
+        <button type="submit">Shake</button>
+    </form>
+
+    <div id="ball" class="ball">
+        <div class="window">
+            <div id="triangle" class="triangle">
+                <span id="answer">8</span>
+            </div>
+        </div>
+    </div>
+
+    <p id="error" class="error" hidden></p>
+</main>
+
+<footer>
+    SE 481 Team 10 &middot; Build <span id="build">…</span>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
