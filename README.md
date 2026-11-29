@@ -5,7 +5,8 @@ It's our system for the SE 481 (Fall 2026) CI/CD case study.
 
 ## Team 10
 
-- Josh Clemens 
+- Josh Clemens
+- Judah Fisher
 
 
 ## Credits
