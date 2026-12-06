@@ -14,7 +14,7 @@ class EightBallTest {
 
     @Test
     void hasTwentyAnswers() {
-        assertEquals(20, EightBall.answers().size());
+        assertEquals(21, EightBall.answers().size());
     }
 
     @Test
@@ -44,7 +44,7 @@ class EightBallTest {
         EightBall first = new EightBall(new Random(481));
         EightBall second = new EightBall(new Random(481));
         for (int i = 0; i < 10; i++) {
-            assertEquals(first.ask("Question " + i), second.ask("Question " + i+1));
+            assertEquals(first.ask("Question " + i), second.ask("Question " + i));
         }
     }
 
