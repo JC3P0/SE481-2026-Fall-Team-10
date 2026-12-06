@@ -1,7 +1,5 @@
 package edu.csusm.se481.magic8ball;
 
-import org.junit.jupiter.api.Test;
-
 import java.util.HashSet;
 import java.util.List;
 import java.util.Random;
@@ -10,6 +8,7 @@ import java.util.Set;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
+import org.junit.jupiter.api.Test;
 
 class EightBallTest {
 
@@ -45,7 +44,7 @@ class EightBallTest {
         EightBall first = new EightBall(new Random(481));
         EightBall second = new EightBall(new Random(481));
         for (int i = 0; i < 10; i++) {
-            assertEquals(first.ask("Question " + i), second.ask("Question " + i));
+            assertEquals(first.ask("Question " + i), second.ask("Question " + i+1));
         }
     }
 
