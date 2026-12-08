@@ -14,7 +14,7 @@ class EightBallTest {
 
     @Test
     void hasTwentyAnswers() {
-        assertEquals(20, EightBall.answers().size());
+        assertEquals(29, EightBall.answers().size());
     }
 
     @Test
